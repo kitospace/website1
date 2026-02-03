@@ -1,0 +1,38 @@
+[
+  {
+    "slug": "adversarial-robustness-autonomous-driving",
+    "title": "Adversarial Robustness for Autonomous Driving Perception",
+    "description": "Research on adversarial patches and physical-world attacks against object detectors in autonomous driving.",
+    "tags": ["Robustness", "CV"],
+    "github": "",
+    "demo": "",
+    "thumbnail": "",
+    "date": "2024",
+    "highlight": true,
+    "metrics": ["Model robustness improvement", "Attack success rate reduction"]
+  },
+  {
+    "slug": "production-rag-pipeline",
+    "title": "Production RAG Pipeline for Enterprise Search",
+    "description": "End-to-end RAG system with hybrid retrieval and reranking, deployed at Optum.",
+    "tags": ["NLP", "Agents"],
+    "github": "",
+    "demo": "",
+    "thumbnail": "",
+    "date": "2024",
+    "highlight": true,
+    "metrics": ["Reduced hallucination ~40%", "Improved retrieval precision"]
+  },
+  {
+    "slug": "mcp-server-suite",
+    "title": "MCP Server Suite for AI Agent Tooling",
+    "description": "Model Context Protocol servers enabling AI agents to query internal APIs and tools.",
+    "tags": ["Agents"],
+    "github": "",
+    "demo": "",
+    "thumbnail": "",
+    "date": "2024",
+    "highlight": true,
+    "metrics": ["3+ servers shipped", "Cross-team adoption"]
+  }
+]
